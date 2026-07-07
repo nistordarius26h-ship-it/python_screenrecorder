@@ -1,5 +1,7 @@
 # Python Screen Recorder
 
+https://github.com/user-attachments/assets/d271d825-1c38-47cd-9350-feb0f8f92797
+
 ## Description
 Python Screen Recorder is a simple desktop screen recording application built with Python. It continuously captures screenshots of the user's screen and combines them into a video file using OpenCV. This project demonstrates how multiple Python libraries can work together to perform real-time screen capture and video processing.
 I created this project to learn more about computer vision and automation with Python. Instead of using external screen recording software, I wanted to understand how a screen recorder works by building one from scratch.
